@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "PromptShield",
+  "version": "0.1.0",
+  "description": "Review and redact common sensitive patterns locally before sharing prompts.",
+  "action": {
+    "default_title": "Open PromptShield"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
