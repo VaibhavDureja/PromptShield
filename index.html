@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PromptShield</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<main>
+<header><p class="eyebrow">LOCAL REDACTION / 0.1</p><h1>PromptShield</h1><p>Review your prompt before sharing it. No website access or automatic interception.</p></header>
+<section><label for="original">1. Paste text to review</label><textarea id="original" maxlength="100000" spellcheck="false" placeholder="Paste your prompt here"></textarea><button id="redact">Redact detected patterns</button></section>
+<section><label for="output">2. Inspect and copy the result</label><textarea id="output" spellcheck="false" readonly></textarea><button id="copy">Copy redacted text</button><p id="status" role="status" aria-live="polite"></p></section>
+<section><label for="response">3. Optional: paste a response to restore placeholders locally</label><textarea id="response" maxlength="100000" spellcheck="false"></textarea><button id="restore">Restore placeholders</button><label for="restored">Restored text</label><textarea id="restored" readonly></textarea></section>
+<button id="clear" class="secondary">Clear session</button>
+<p class="note">Pattern matching is incomplete; inspect all text before sharing. The last redaction mapping is held in this tab's memory only. Closing or reloading the tab loses it. Restored text contains your sensitive data.</p>
+</main><script src="redact.js"></script><script src="ui.js"></script>
+</body></html>
